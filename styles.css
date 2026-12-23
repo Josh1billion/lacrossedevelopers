@@ -93,7 +93,7 @@ footer h2 { margin-bottom: 10px; }
   .meeting div { padding-inline: 1.5vw; gap: 6px 10px; }
 }
 @media (max-width: 970px) {
-  .hero { background-position: right, left 17vw bottom; background-image: linear-gradient(90deg, var(--sky) 38%, transparent 69%), url(images/river.svg); }
+  .hero { background-position: right, right -6vw bottom; background-image: linear-gradient(90deg, var(--sky) 38%, transparent 69%), url(images/river.svg); }
   .intro { max-width: 48vw; font-size: 1.05rem; }
   .meeting div { display: block; }
   .meeting h2 { margin: 6px 0; }

@@ -17,7 +17,11 @@
       <use href="#pine" transform="translate(50 31) scale(.55)"/>
     </g>
     <path id="bird" d="M0 0Q10-1 15 6Q21-3 32-3Q22 0 15 11Q9 3 0 0" fill="#17425a"/>
-    <path id="truss" d="M0 0l25-28L50 0l25-28 25 28m-75-28V0m25-28V0m25-28V0M0 0v-28h100V0"/>
+    <g id="truss-half" fill="none" stroke="#143e54" stroke-linejoin="round">
+      <path stroke-width="5" d="M364 281H394Q464 281 534 238Q596 273 674 273"/>
+      <path stroke-width="2.5" d="M394 307v-26l28 26v-28l28 28v-33l28 33v-41l28 41v-53l28 53v-69
+        M534 307l28-55v55l28-45v45l28-39v39l28-35v35l28-34v34"/>
+    </g>
   </defs>
   <path fill="url(#sky)" d="M0 0h1000v560H0z"/>
   <circle cx="692" cy="176" r="89" fill="#ffdc8b"/>
@@ -41,15 +45,21 @@
     <path d="M400 365l175-5-39 5zM506 397l115-4-36 5zM706 445l160-11-21 7zM340 491l260-19-49 9zM495 518l200-17-50 9z"/>
   </g>
   <path fill="#357e8d" d="M0 328h420l151 12-222 11 58 5L0 400z"/>
-  <g fill="#143e54">
-    <path d="M324 307h676v8H324zM505 314h18l-4 8v26h-10v-26zM786 314h18l-4 8v26h-10v-26z"/>
-    <path d="M500 347h28l-1 4h-26zM781 347h28l-1 4h-26z"/>
+  <!-- The two bridges overlap when viewed from the river. -->
+  <use href="#truss-half"/>
+  <use href="#truss-half" transform="translate(1348 0) scale(-1 1)"/>
+  <g fill="none" stroke="#35738b">
+    <path stroke-width="2" d="M562 280v29m28-50v50m28-64v64m28-73v73m28-76v76m28-73v73m28-64v64m28-50v50m28-29v29"/>
+    <path stroke-width="8" d="M534 309Q674 157 814 309"/>
+    <path stroke="#86bcc9" stroke-width="2" d="M534 306Q674 154 814 306"/>
   </g>
-  <g fill="none" stroke="#143e54" stroke-width="3" stroke-linejoin="round">
-    <use href="#truss" x="314" y="307"/><use href="#truss" x="414" y="307"/>
-    <use href="#truss" x="795" y="307"/><use href="#truss" x="895" y="307"/>
-    <path stroke-width="6" d="M414 279h100l67-68 35 27h77l35-27 67 68h200"/>
-    <path d="M514 307l34-63 33 63 35-69 38 69 39-69 35 69 33-63 34 63M548 244v63m33-96v96m35-69v69m38-69v69m39-69v69m35-96v96m33-63v63"/>
+  <g fill="#143e54">
+    <path d="M324 304h676v10H324zM521 314h26l-6 9v32h-14v-32zM801 314h26l-6 9v32h-14v-32z"/>
+    <path d="M520 353h28v5h-28zM800 353h28v5h-28z"/>
+  </g>
+  <path stroke="#ffcf83" stroke-width="2" d="M534 307h280"/>
+  <g fill="#fff2b6" stroke="#e89d50">
+    <circle cx="534" cy="235" r="3"/><circle cx="674" cy="229" r="3"/><circle cx="814" cy="235" r="3"/>
   </g>
   <path fill="#296478" d="M1000 318q-63 0-118 32l-50 9 111 17-178 21 235 15Z"/>
   <g fill="#17485d">
